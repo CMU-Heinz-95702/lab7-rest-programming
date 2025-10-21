@@ -8,13 +8,9 @@ From the JAX-RS documentation: "In the REST architectural style, data and functi
 
 The central idea is to associate a URL path and an HTTP verb with each resource or Java method that we want to serve. In the REST architectural style, we use a constrained user interface. We may use GET, PUT, POST, or DELETE but we do not make up names as we do in traditional programming.
 
-:checkered_flag: Answer question 1 on the Canvas quiz named Lab7_Quiz.
-
 ## Modifying a working client and server handling PUT, GET, and DELETE
 
 In RESTful design, the same HTTP operation may be applied to URL's that are related to each other but differ in what resource each represents. In this lab, we experiment with using the HTTP GET with several URL's - one representing a variable name and value stored on the server and the other representing a set of variables stored on the server.
-
-:checkered_flag: Answer question 2 on the Canvas quiz named Lab7_Quiz.
 
 ## Task 0
 
@@ -22,9 +18,8 @@ In Task 0, you will get the following code running in IntelliJ. Create a standar
 Java project named REST_Client_Project. Within that project, use the client side code
 provided here (in the package name, replace "mm6" with your andrew id):
 
-After reading over the code in the REST_Client_Project, answer the next quiz question.
+Be sure to read over and understand the code in the REST_Client_Project.
 
-:checkered_flag: Answer question 3 on the Canvas quiz named Lab7_Quiz.
 
 
 ### Client side code
@@ -398,8 +393,7 @@ http://localhost:8080/RESTServicePrj-1.0-SNAPSHOT/api/variable-memory/someName
 ```
 12. With your restful service running, run the client side code from Task 0.
 
-:checkered_flag: Answer question 4 on the Canvas quiz named Lab7_Quiz.
-
+:checkered_flag: This is the .25 point checkpoint. Show your TA that Task 0 works.
 
 ## Task 1
 
@@ -442,4 +436,5 @@ x is deleted but let's try to read it
 End main of REST lab
 
 ```
-:checkered_flag: Answer question 5 on the Canvas quiz named Lab7_Quiz.
+
+:checkered_flag: This is the .75 point checkpoint. Show your TA that Task 1 works.
